@@ -1,9 +1,9 @@
 class TunnexCli < Formula
   desc "Command-line client for Tunnex Zero Trust networking"
   homepage "https://tunnex.io"
-  url "https://github.com/tunnexio/tunnex/archive/648dba560f646184ef950543cccf180dd30adaf2.tar.gz"
-  version "0.1.61"
-  sha256 "ee005e36221639cb05e958bf5488c5f27dac7780e0f671fc0c0e3534d227db13"
+  url "https://github.com/tunnexio/tunnex/archive/65a5528255177a8a6ee04e61f22a96267d7f3348.tar.gz"
+  version "0.1.65"
+  sha256 "a551295a0915280f36e52ef79bc8631d45a91133a326c0b7a960c52372f213cf"
   license "Apache-2.0"
   revision 1
 
